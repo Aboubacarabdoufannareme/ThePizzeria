@@ -1,0 +1,38 @@
+:root{--accent:#b22222;--bg:#f6f6f6;--dark:#222}
+*{box-sizing:border-box}
+body.site{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:var(--bg);color:var(--dark)}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;background:#fff;border-bottom:2px solid #eee}
+.brand h1{margin:0;font-size:20px}
+.nav a{margin:0 8px;text-decoration:none;color:var(--dark)}
+.nav .cta{background:var(--accent);color:#fff;padding:8px 12px;border-radius:6px}
+.container{max-width:1000px;margin:24px auto;padding:0 16px}
+/* About page image */
+.story{display:grid;grid-template-columns:1fr 2fr;gap:20px;align-items:start}
+.story-img{width:100%;height:550px;object-fit:cover;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+.hero-img{width:100%;height:220px;object-fit:cover;border-radius:8px}
+.btn{display:inline-block;padding:10px 14px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+.features{display:flex;gap:16px;margin-top:24px}
+.features article{background:#fff;padding:12px;border-radius:8px;flex:1}
+.quick-order{background:#fff;padding:16px;border-radius:8px;margin-top:24px}
+.quick-order form{display:flex;gap:8px}
+.quick-order input, .quick-order select{flex:1;padding:8px}
+.site-footer{padding:16px;text-align:center;color:#666}
+.fleet-grid{display:flex;gap:12px}
+.card{background:#fff;padding:10px;border-radius:8px;flex:1;display:flex;flex-direction:column;gap:10px}
+.fleet-img{width:100%;height:180px;object-fit:cover;border-radius:6px}
+.menu-grid{display:flex;gap:12px}
+.menu-item{background:#fff;padding:10px;border-radius:8px;flex:1}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+
+/* Hover zoom behavior */
+.gallery-item{overflow:hidden;border-radius:6px}
+.gallery-item img{transition:transform 350ms cubic-bezier(.2,.9,.2,1);display:block}
+.gallery-item img.zoom{transform:scale(1.9)}
+.muted{color:#777}
+.story ul{line-height:1.6}
+input,select,textarea{font:inherit}
+
+@media(max-width:1000px){.hero{grid-template-columns:1fr}.features{flex-direction:column}}
+@media(max-width:800px){.fleet-grid{flex-direction:column}}

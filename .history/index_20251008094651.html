@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ruthless Pizza Mafia — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="site">
+  <header class="site-header">
+    <div class="brand">
+      <h1>Ruthless Pizza Mafia</h1>
+      <p class="tag">Fast. Serious. Delivered.</p>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="fleet.html">Fleet</a>
+      <a href="menu.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="cta">Order</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img src="assets/pexels-nadine-wuchenauer-695910-1528977.jpg" alt="moped delivery" class="hero-img">
+      <div class="hero-text">
+        <h2>We deliver more than pizza — we deliver respect.</h2>
+        <p>Our mopeds run on corners, courage, and perfectly baked dough. Same-day delivery across the city.</p>
+        <a href="menu.html" class="btn">See Menu</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <article>
+        <h3>Fleet</h3>
+        <p>200+ mopeds and scooters, trained riders, timed routes.</p>
+      </article>
+      <article>
+        <h3>Family-Run</h3>
+        <p>Old-school Italian methods with modern efficiency.</p>
+      </article>
+      <article>
+        <h3>Serious About Quality</h3>
+        <p>Hand-tossed dough, secret sauce, and strict delivery standards.</p>
+      </article>
+    </section>
+
+    <section class="quick-order">
+      <h3>Quick order</h3>
+      <form id="quickOrder" onsubmit="return submitQuickOrder(event)">
+        <input name="name" placeholder="Your name" required>
+        <input name="address" placeholder="Delivery address" required>
+        <select name="pizza" aria-label="Pizza choice">
+          <option>Margherita</option>
+          <option>Pepperoni</option>
+          <option>Capricciosa</option>
+          <option>Boss Special</option>
+        </select>
+        <button type="submit" class="btn">Order Now</button>
+      </form>
+      <p class="muted">Orders monitored by the capo. No games.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; Ruthless Pizza Mafia — Fleet deliveries.  All fictional. For creative use only.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
